@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Raphaël Razafindralambo / Personal page"
+title                    : "Raphaël Razafindralambo"
 title_separator          : "-"
 name                     : &name "Raphaël Razafindralambo"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Raphaël Razafindralambo, PhD student in machine learning (diffusion models, guidance, ensembles) at Inria and Université Côte d'Azur."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://rarazafin.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -23,9 +23,9 @@ repository               : "rarazafin/rarazafin.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "photo_id.jpg"
+  avatar           : "raphael.jpg"
   name             : "Raphaël Razafindralambo" 
-  bio              : "2nd year PhD student from Centre Inria d'Université Côte d'Azur"
+  bio              : "PhD student at Centre Inria d'Université Côte d'Azur"
   location         : "France"
   employer         : "Université Côte d'Azur"
   email            : "raphael[dot]razafindralambo[at]inria[dot]fr" 
@@ -36,20 +36,20 @@ author:
 
 
   # Repositories and software development
-  github           : "https://github.com/rarazafin"   
+  github           : "rarazafin"   
 
   # Social media
-  linkedin         :  "www.linkedin.com/in/raphael-razafindralambo"
+  linkedin         : "raphael-razafindralambo"
 
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  preprints:
-    title: Preprints
-  manuscripts:
-    title: Journal Articles
   conferences:
     title: Conference Papers
+  manuscripts:
+    title: Journal Articles
+  preprints:
+    title: Preprints
 
 
 # Site Settings

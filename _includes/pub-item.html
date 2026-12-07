@@ -1,0 +1,32 @@
+{%- comment -%}
+  One publication. Expects a variable `pub` (a document of the publications collection).
+{%- endcomment -%}
+<div class="pub">
+<div class="pub__aside">
+<div class="pub__tag">{% if pub.venue_short %}{{ pub.venue_short }}{% else %}{{ pub.date | date: "%Y" }}{% endif %}</div>
+{%- if pub.teaser %}
+<a class="pub__teaser" href="{{ site.baseurl }}/images/teasers/{{ pub.teaser_full | default: pub.teaser }}" target="_blank" rel="noopener" title="Click to enlarge"><img src="{{ site.baseurl }}/images/teasers/{{ pub.teaser }}" alt="{{ pub.teaser_alt | default: pub.title | escape }}" loading="lazy"></a>
+{%- endif %}
+</div>
+<div class="pub__body">
+<a class="pub__title" href="{% if pub.paperurl %}{{ pub.paperurl }}{% else %}{{ site.baseurl }}{{ pub.url }}{% endif %}">{{ pub.title }}</a>
+{%- if pub.authors %}
+<div class="pub__authors">{{ pub.authors | replace: "Raphaël Razafindralambo", "<strong>Raphaël Razafindralambo</strong>" }}</div>
+{%- endif %}
+<div class="pub__venue">{{ pub.venue }}, {{ pub.date | date: "%Y" }}</div>
+{%- if pub.tldr %}
+<div class="pub__tldr">{{ pub.tldr }}</div>
+{%- endif %}
+<div class="pub__links">
+{%- if pub.pmlr %}<a class="pub__btn" href="{{ pub.pmlr }}">PMLR</a>{% endif -%}
+{%- if pub.openreview %}<a class="pub__btn" href="{{ pub.openreview }}">OpenReview</a>{% endif -%}
+{%- if pub.arxiv %}<a class="pub__btn" href="{{ pub.arxiv }}">arXiv</a>{% endif -%}
+{%- if pub.code %}<a class="pub__btn" href="{{ pub.code }}">Code</a>{% endif -%}
+{%- if pub.slidesurl %}<a class="pub__btn" href="{{ pub.slidesurl }}">Slides</a>{% endif -%}
+{%- if pub.posterurl %}<a class="pub__btn" href="{{ pub.posterurl }}">Poster</a>{% endif -%}
+{%- if pub.bibtex %}
+<details class="pub__bib"><summary class="pub__btn">BibTeX</summary><pre>{{ pub.bibtex | strip | escape }}</pre></details>
+{%- endif %}
+</div>
+</div>
+</div>

@@ -1,0 +1,21 @@
+{%- comment -%}
+  List of talks and posters, most recent first.
+{%- endcomment -%}
+{%- assign talks_sorted = site.talks | sort: "date" | reverse -%}
+<div class="talk-list">
+{%- for talk in talks_sorted -%}
+<div class="talk">
+<div class="talk__date">{{ talk.date | date: "%b %Y" }}</div>
+<div class="talk__body">
+<div class="talk__head"><span class="talk__type talk__type--{{ talk.type | downcase }}">{{ talk.type }}</span> <span class="talk__event">{% if talk.venue_url %}<a href="{{ talk.venue_url }}">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}</span></div>
+{%- if talk.paper %}
+<div class="talk__paper">{{ talk.paper }}</div>
+{%- endif %}
+<div class="talk__venue">{{ talk.venue }} · {{ talk.location }}</div>
+{%- if talk.slidesurl %}
+<div class="pub__links"><a class="pub__btn" href="{{ talk.slidesurl }}">Slides</a></div>
+{%- endif %}
+</div>
+</div>
+{%- endfor -%}
+</div>

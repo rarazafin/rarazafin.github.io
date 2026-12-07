@@ -1,0 +1,11 @@
+{%- comment -%}
+  List of publications, most recent first.
+  Optional: assign `pub_category` before including to keep a single category.
+{%- endcomment -%}
+{%- assign pubs_sorted = site.publications | sort: "date" | reverse -%}
+<div class="pub-list">
+{%- for pub in pubs_sorted -%}
+{%- if pub_category and pub.category != pub_category -%}{%- continue -%}{%- endif -%}
+{% include pub-item.html %}
+{%- endfor -%}
+</div>

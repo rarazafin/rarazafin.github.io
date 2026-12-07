@@ -1,0 +1,22 @@
+# News shown on the home page, most recent first.
+# To add a news item, copy two lines at the top of the list.
+# `text` accepts Markdown: *italics*, **bold**, [links](https://...).
+# The home page shows the first 6 items; older ones go in a collapsible "Older news" block.
+
+- date: "Dec 2026"
+  text: "We're presenting our paper *Towards More General Control of Diffusion Models Using Jeffrey Guidance* at [NeurIPS 2026](https://neurips.cc/) in Paris, both in the main conference and at the [PriGM workshop](https://sites.google.com/view/prigmneurips2026/home). Come say hi at the poster!"
+
+- date: "Dec 2026"
+  text: "We're also presenting our TMLR paper *When Are Two Scores Better Than One?* at the [ELLIS UnConference](https://ellis-unconference.github.io/), which opens the NeurIPS satellite in Paris."
+
+- date: "Nov 2026"
+  text: "I spent ten weeks as a visiting researcher at DTU (Technical University of Denmark) in Copenhagen, from September to November, working with Christian Hvilshøj and Jes Frellsen."
+
+- date: "Sep 2026"
+  text: "Our paper on Jeffrey guidance, a new way to steer diffusion models towards a target distribution, was accepted at NeurIPS 2026!"
+
+- date: "Sep 2026"
+  text: "We presented our UAI paper on ensemble aggregation as a poster at [GenU 2026](https://genu.ai/2026) in Copenhagen."
+
+- date: "Aug 2026"
+  text: "We presented our paper *Beyond Mixtures and Products for Ensemble Aggregation* at [UAI 2026](https://www.auai.org/uai2026/) in Amsterdam."
